@@ -1,0 +1,139 @@
+/* General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaecee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Form container */
+.container {
+    width: 100%;
+    max-width: 450px;
+    background-color: rgb(243, 242, 242);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #174ea6;
+    margin-bottom: 10px;
+}
+
+/* Subtitle */
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+/* Input labels */
+label,
+.group-label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 7px;
+    margin-top: 15px;
+    color: #333;
+}
+
+/* Input fields and dropdown */
+input:not([type="radio"]),
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Input focus effect */
+input:focus,
+select:focus {
+    border-color: #174ea6;
+    box-shadow: 0 0 5px rgba(23, 78, 166, 0.3);
+}
+
+/* Gender selection */
+.radio-group {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.radio-group label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: normal;
+    margin-top: 5px;
+}
+
+/* Submit button */
+button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 25px;
+    background-color: #174ea6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #103b80;
+}
+
+/* Success and error messages */
+#message {
+    text-align: center;
+    margin-top: 20px;
+    padding: 12px;
+    font-weight: bold;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/* Success message */
+.success {
+    color: #155724;
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+}
+
+/* Error message */
+.error {
+    color: #721c24;
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+}
+
+/* Mobile responsive design */
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
