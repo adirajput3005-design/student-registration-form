@@ -45,3 +45,5 @@ Aditya Rajput
 
 ## Purpose
 This project was developed as part of an academic practical project to understand web development, GitHub version control, and AWS cloud deployment.
+## Static Website Hosting
+http://student-registration-form-aditya-2026.s3-website.ap-south-1.amazonaws.com
